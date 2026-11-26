@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Ivandevp25/Ivandevp25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Ivan 👋
 
-Here are some ideas to get you started:
+### Desarrollo web en **SEOMOS**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🟠 **Ideas, código y soluciones digitales**
+
+[![SEOMOS](https://img.shields.io/badge/Conoce-SEOMOS-f46b21?style=for-the-badge)](https://www.seomos.com/)
+
+</div>
+
+---
+
+### 💻 Sobre mí
+
+Soy desarrollador web y trabajo en la creación de experiencias digitales, sitios web y herramientas que ayudan a llevar las ideas a la práctica.
+
+### 🛠️ En qué trabajo
+
+- 🌐 Desarrollo y personalización de sitios web.
+- 🧩 WordPress, Elementor y WooCommerce.
+- ⚙️ Plugins y funcionalidades a medida.
+- 📱 Experiencias adaptables a diferentes dispositivos.
+
+### 🚀 Proyecto destacado
+
+**[Más Metros · Cotizador](https://github.com/Ivandevp25/mas-metros-cotizador)**  
+Un espacio para el desarrollo del cotizador de Más Metros.
+
+---
+
+<div align="center">
+
+**Creando experiencias digitales en SEOMOS** 🟠  
+[seomos.com](https://www.seomos.com/)
+
+</div>
